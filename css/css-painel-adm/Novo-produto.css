@@ -1,0 +1,102 @@
+.container {
+    display: flex; /* isso aqui fez com q o UL e o INPUT ficassem um do lado do outro */
+}
+
+.conteudo {
+    margin-top: 7vh;
+    margin-left: 30vh;
+}
+
+input{
+    display: block;
+    margin-top: 2vh;
+    width: 40vh;
+    height: 6vh;
+    padding: 2vh;
+    color: blue;
+}
+
+.escolher-tamanho{
+    margin-top: 2vh;
+}
+
+.tamanho{
+    width: 20vh;
+    height: 5vh;
+    padding-left: 10px;
+}
+
+.foto-roupa{
+    width: 50vh;
+    height: 50vh;
+    border: solid;
+    border-width: 1px;
+    margin-left: 15vh;
+    margin-top: 9vh;
+    text-align: center;
+}
+
+.foto-roupa svg{
+    margin-top: 3vh;
+    width: 32vh;
+    height: 32vh;
+}
+
+.foto-roupa input{
+    margin: auto;
+}
+
+input[type="file"] {
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+    width: 40vh;
+    height: 8vh;
+}
+
+/* Personaliza o botão de anexar imagem da roupa*/
+input[type="file"]::file-selector-button {
+    background-color: rgba(64, 123, 255, 1);
+    border: none;
+    color: white;
+    width: 25vh;
+    height: 4vh;
+    font-size: 2.4vh;
+    margin-bottom: 43vh;
+
+}
+
+.botao-novo-produto{
+    margin-top: 10vh;
+}
+
+.botao-salvar{
+    padding: 1vh;
+    width: 25vh;
+    height: 6vh;
+    border: none;
+    background-color: rgba(21, 183, 0, 1);
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.botao-salvar:hover{
+    background-color: rgb(16, 136, 0);
+}
+
+.botao-cancelar{
+    padding: 1vh;
+    width: 25vh;
+    height: 6vh;
+    border: none;
+    background-color: rgba(209, 0, 0, 1);
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.botao-cancelar:hover{
+    background-color: rgb(163, 0, 0);
+}
+
+

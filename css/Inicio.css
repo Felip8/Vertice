@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/*container-imagem-fundo*/
+
+.container-imagem-fundo {
+    background-image: url('/img/imagem-fundo.png'); /* Caminho da sua imagem */
+    background-size: cover;      /* Cobre toda a área */
+    background-position: center; /* Centraliza */
+    background-repeat: no-repeat;
+    height: 100vh;               /* 100% da altura da tela */
+    display: flex;
+    color: white;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.conteudo {
+    min-height: 100vh; /* só pra ter espaço pra rolar */
+    background-color: #f5f5f5;
+    padding: 50px;
+}
+
+h1{
+    margin-top: 70vh;
+    font-size: 10vh;
+    margin-left: 5vh;
+    display: block;
+}
+
+p{
+    margin-left: 5vh;
+}
+
+/*container-imagem-fundo*/
+
+/*container-imagens-modelos*/
+
+.imagem{
+    width: 50vh;
+}

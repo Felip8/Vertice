@@ -1,0 +1,66 @@
+.container {
+    display: flex; /* isso aqui fez com q o UL e o INPUT ficassem um do lado do outro */
+}
+
+.conteudo {
+    margin: auto; /*CENTRALIZA TODO O CONTEÚDO DA PÁGINA DE PRODUTOS NO MEIO*/
+    margin-top: 7vh;
+}
+
+.div-input {
+    display: block;
+    position: relative; /* necessário para o posicionamento absoluto da lupa */
+    width: 70vh; /* mesma largura do input */
+    margin: auto;
+}
+
+.div-input input {
+    width: 100%;
+    padding: 15px 0px 15px 35px; /* espaço à esquerda para a lupa */
+    border: none;
+    box-shadow: 0px 3px 4px rgb(151, 151, 151);
+}
+
+.div-input svg {
+    position: absolute;
+    left: 10px; /* distância da borda esquerda do input */
+    top: 50%;
+    transform: translateY(-50%); /* centraliza verticalmente */
+    color: gray;
+    pointer-events: none; /* para não bloquear o clique no input */
+}
+
+button{
+    width: 25vh; /* 21 é o tamanho mínimo para o botão, se colocar 20 quebra*/
+    padding: 2vh;
+    border: none;
+    margin-top: 10vh;
+}
+
+.conteudo-button{
+    text-align: right;
+}
+
+.botao-novo-produto{
+    background-color: rgba(21, 183, 0, 1);
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.botao-novo-produto:hover{
+    background-color: rgb(16, 136, 0);
+}
+
+.botao-excluir-selecionados{
+    background-color: rgba(209, 0, 0, 1);
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.botao-excluir-selecionados:hover{
+    background-color: rgb(163, 0, 0);
+}
+
+

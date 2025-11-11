@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <button onclick="botaoNome()">Nome</button>
+    <button onclick="botaoCorpo()">Corpo</button>
+    <button onclick="botaoEndereco()">endereco</button>
+    <button onclick="mensagemCompleta() ">Mensagem completa</button>
+
+    <p id="texto"></p>
+    <p id="texto2"></p>
+    <p id="texto3"></p>
+    <p id="texto4"></p>
+
+    <script>
+        const pessoa = {
+            nome: 'Felipe',
+            idade: 21,
+            sexo: 'M',
+            corpo: {
+                braco: 2,
+                perna: 2,
+                cabeca: 1
+            },
+            endereco: {
+                rua: 'valdir fontanella cordova',
+                cidade: 'santa tereza do oeste',
+                bairo: 'jardim união'
+            }
+        }
+
+        function botaoNome() {
+            const teste = document.getElementById('texto');
+            teste.textContent = pessoa.nome;
+        }
+
+        function botaoCorpo() {
+            const teste = document.getElementById('texto');
+            teste.textContent = pessoa.corpo.cabeca;
+        }
+
+        function botaoEndereco() {
+            const teste = document.getElementById('texto');
+            teste.textContent = pessoa.endereco.cidade;
+        }
+
+        function mensagemCompleta() {
+            const texto2 = document.getElementById('texto2');
+            texto2.textContent = `Meu nome é ${pessoa.nome}.`
+
+            const botao = document.createElement('button');
+            botao.textContent = 'Continue'
+
+            botao.onclick = function () {
+                texto3.textContent = `Eu tenho ${pessoa.idade} anos`
+            }
+
+            document.body.appendChild(botao)/*isso faz o botao aparecer*/
+        }
+
+        function continuacaoMensagem(){
+
+        }
+
+
+
+    </script>
+</body>
+
+</html>
